@@ -1,0 +1,1 @@
+var json_CiudadSalud_13 = {"type":"FeatureCollection","name":"CiudadSalud_13","crs":{"type":"name","properties":{"name":"urn:ogc:def:crs:OGC:1.3:CRS84"}},"features":[{"type":"Feature","properties":{"fid":"1","Name":"Distrito Tonalá"},"geometry":{"type":"Point","coordinates":[-103.225461769360095,20.560074418873675]}}]}
